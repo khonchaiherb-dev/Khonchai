@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T11:55:16.963Z",
+  "generated_at": "2026-12-08T12:19:15.312Z",
   "status_model": "academic-answer-remediation-status-v1",
   "source_audit_generated_at": "2026-12-08T11:55:02.507Z",
   "regression_guard": {
