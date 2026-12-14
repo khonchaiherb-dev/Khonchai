@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T14:58:21.094Z",
+  "generated_at": "2026-12-14T15:48:11.930Z",
   "status_model": "academic-answer-remediation-status-v1",
-  "source_audit_generated_at": "2026-12-13T14:31:28.583Z",
+  "source_audit_generated_at": "2026-12-14T15:48:01.440Z",
   "regression_guard": {
-    "compared_to_generated_at": "2026-12-12T15:40:04.746Z",
+    "compared_to_generated_at": "2026-12-13T14:31:28.583Z",
     "comparable": true,
     "previous_flagged": 600,
     "current_flagged": 600,
