@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T07:44:06.561Z",
+  "generated_at": "2026-12-26T07:22:13.978Z",
   "audit_model": "answer-conspicuousness-v1",
   "policy": {
     "note": "Public-safe QA signal only. A flag does not prove a question is invalid; it identifies answer-length patterns for human review.",
@@ -9,7 +9,7 @@
     "watch": "outside by >=8 chars and ratio >=1.25 or <=0.80"
   },
   "regression_guard": {
-    "compared_to_generated_at": "2026-12-24T07:29:55.401Z",
+    "compared_to_generated_at": "2026-12-25T07:44:06.561Z",
     "comparable": true,
     "previous_flagged": 600,
     "current_flagged": 600,
